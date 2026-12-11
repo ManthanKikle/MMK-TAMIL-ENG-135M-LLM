@@ -99,7 +99,7 @@ During training, the script checks progress in three ways:
 
 1)Andrej Karpathy (build-nanogpt): The core GPT-2 model architecture, DataLoaderLite, NANOGPT_SCALE_INIT initialization, and HellaSwag evaluation structure are adapted from Andrej Karpathy's [Let's reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU) tutorial and build-nanogpt repository.
 
-2)Dataset & Tokenizer Authors:** [AI4Bharat](https://huggingface.co/ai4bharat) for the Sangraha Tamil corpus, [HuggingFaceFW](https://huggingface.co/HuggingFaceFW) for FineWeb-Edu, and [Zhagaram Labs](https://huggingface.co/zhagaramlabs/ezhuthu-64k) for the ezhuthu-64k Tamil-English tokenizer.
+2)Dataset & Tokenizer Authors: [AI4Bharat](https://huggingface.co/ai4bharat) for the Sangraha Tamil corpus, [HuggingFaceFW](https://huggingface.co/HuggingFaceFW) for FineWeb-Edu, and [Zhagaram Labs](https://huggingface.co/zhagaramlabs/ezhuthu-64k) for the ezhuthu-64k Tamil-English tokenizer.
 
 3)Google Gemini(Hydrogen): Used as a thought partner and debugging assistant.
 
