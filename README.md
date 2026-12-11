@@ -32,6 +32,7 @@ Everything runs inside the single 6 cell notebook (Train.ipynb) so it can run cl
 
 The model is a decoder only Transformer with ~135.0M trainable parameters. It uses the standard GPT-2 layout (12 layers, 12 attention heads, 768 hidden dimensions, 1024-token context window), with the extra ~11M parameters coming from the larger 64,128 token Tamil-English vocabulary table.
 
+```text
 Input Token IDs: (B, T)  [T <= 1024]
        │
        ├──► Token Embedding (wte):    (64128, 768)  ──► 49.25M params
@@ -60,6 +61,7 @@ Input Token IDs: (B, T)  [T <= 1024]
        │
        ▼
   Output Logits: (B, T, 64128)
+```
 
 ---
 
