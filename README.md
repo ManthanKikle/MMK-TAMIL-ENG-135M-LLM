@@ -6,7 +6,7 @@ From scratch PyTorch pretraining pipeline for a 135M bilingual Tamil-English GPT
 
 # Why I Built This
 
-To really understand how LLMs are trained, I wanted to write every component myself in PyTorch from sharding and DDP gradient accumulation to learning rate scheduling and checkpoint recovery. Extending that into a bilingual Tamil English run on free 12 hour Kaggle T4 sessions forced me to solve practical VRAM, throughput, and multi session resumption problems, for 6 SHIFTS for total of 60 hours.
+To really understand how LLMs are trained, using PyTorch from sharding and DDP gradient accumulation to learning rate scheduling and checkpoint recovery. Extending that into a bilingual Tamil English run on free 12 hour Kaggle T4 sessions forced me to solve practical VRAM, throughput, and multi session resumption problems, for 6 SHIFTS for total of 60 hours.
 
 ---
 
