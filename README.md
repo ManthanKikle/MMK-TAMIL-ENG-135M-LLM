@@ -95,6 +95,29 @@ During training, the script checks progress in three ways:
 
 ---
 
+# Evaluation Results (Step 12,000)
+
+Full evaluation notebook: `eng-tamil-eval.ipynb`
+
+| Metric | Result | Reference |
+|---|---|---|
+| Parameters | 135,092,736 | GPT-2 small: 124M |
+| Validation loss (50/50 Tamil-English) | 3.2126 (perplexity ~24.8) | not comparable to GPT-2 |
+| HellaSwag (zero-shot) | 28.09% | GPT-2 124M: 29.45%, random: 25% |
+| Tamil loss / perplexity (Sangraha) | 3.2247 / 25.15 | |
+| English loss / perplexity (FineWeb-Edu) | 3.0322 / 20.74 | |
+
+![Training and validation loss](assets/loss_curve.png)
+![HellaSwag accuracy](assets/hellaswag.png)
+
+1) Training health: Train and validation loss overlap, so there is no overfitting. Validation was still improving at step 12,000. The GPT-2 line in the plot is only a visual anchor, since per-token loss depends on the tokenizer and data.
+
+2) HellaSwag: 28.09% is about 1.4 points below GPT-2 124M and 3 points above chance. It is English-only, so it says nothing about Tamil.
+
+4) Generation: Text is fluent but unreliable. Expect invented facts, repetition loops, and occasional jumps into unrelated English after <|endoftext|>.
+
+---
+
 # Acknowledgments
 
 1)Andrej Karpathy (build-nanogpt): The core GPT-2 model architecture, DataLoaderLite, NANOGPT_SCALE_INIT initialization, and HellaSwag evaluation structure are adapted from Andrej Karpathy's [Let's reproduce GPT-2 (124M)](https://www.youtube.com/watch?v=l8pRSuU81PU) tutorial and build-nanogpt repository.
